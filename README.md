@@ -21,9 +21,13 @@ Screenshots use demonstration data. See [active synchronization](docs/screenshot
 **Portable, Download-and-Run Application — No Installer Required**
 
 1. Download and extract `SyncLantern-1.9.4.0-portable.zip` from the [GitHub Releases page](https://github.com/StinkEyeSyndicate/SyncLantern-for-OneDrive/releases). It contains the versioned executable, `SHA256SUMS.txt`, and the combined license. The same files are also available individually.
-2. Compare the executable's hash with `SHA256SUMS.txt`. For version 1.9.4.0, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SyncLantern-for-OneDrive-1.9.4.0.exe'` in PowerShell from the download folder. The executable is unsigned, so Windows may show a security or publisher warning.
+2. Compare the executable's hash with `SHA256SUMS.txt`. For version 1.9.4.0, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SyncLantern-for-OneDrive-1.9.4.0.exe'` in PowerShell from the download folder.
 3. For permanent use, paste `%LOCALAPPDATA%` into File Explorer, create `Programs\SyncLantern` if needed, and place the executable there. Another local folder, such as `C:\Tools\SyncLantern`, also works. Desktop and Downloads are suitable for a quick launch. Keep the permanent copy outside OneDrive-synced folders so you can open the monitor even when sync is unavailable.
 4. Double-click the executable. Live monitoring requires the OneDrive Personal desktop app to be running and signed in. If OneDrive is closed, the dashboard shows **OneDrive stopped** and offers **Start OneDrive**. Open **Sync Report** to review observed file outcomes.
+
+### Windows SmartScreen
+
+The 1.9.4.0 executable is unsigned. Windows may show **Windows protected your PC** when you open it. Use the [official GitHub release](https://github.com/StinkEyeSyndicate/SyncLantern-for-OneDrive/releases/tag/v1.9.4.0) and verify the executable against the [published SHA-256 checksum](https://github.com/StinkEyeSyndicate/SyncLantern-for-OneDrive/releases/download/v1.9.4.0/SHA256SUMS.txt). If the checksum matches and you trust the source, choose **More info** and then **Run anyway**, if offered. If the checksum differs, stop and download a fresh copy. Follow your organization's policy on managed devices. [Microsoft's SmartScreen guidance](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
 
 To check the running version, open **Sync help**. You can also check the executable's **Properties** > **Details** in File Explorer.
 
