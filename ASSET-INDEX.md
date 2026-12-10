@@ -9,7 +9,7 @@
 
 ## Screenshots
 
-The images were captured from the Windows application and an Excel view of its CSV output. All records and paths are demonstration data. Images show application behavior under simulated readings.
+The images were captured from the Windows application and an Excel view of its CSV output. All records and paths are demonstration data. Images show application behavior under simulated readings. The project owner approved all six images for publication on December 10, 2026.
 
 | Asset | Repository file | Capture (Central time) | SHA-256 | Provenance |
 | --- | --- | --- | --- | --- |
