@@ -1,0 +1,3 @@
+# Preserve the byte layout of the XAML embedded by build.cmd.
+MonitorWindow.xaml text eol=crlf
+LICENSE text eol=lf

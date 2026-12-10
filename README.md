@@ -36,7 +36,7 @@ To check the running version, open **Sync help**. You can also check the executa
 
 ## Build from source
 
-Clone or download this repository on Windows 11 and run `build.cmd` from its root. This script uses the Windows .NET Framework C# compiler and its WPF and Windows Forms libraries. It reads the included XAML and revision 006 icon and writes the executable to `bin\SyncLantern for OneDrive.exe`.
+Clone this repository on Windows 11 and run `build.cmd` from its root. This script uses the Windows .NET Framework C# compiler and its WPF and Windows Forms libraries. It reads the included XAML and revision 006 icon and writes the executable to `bin\SyncLantern for OneDrive.exe`.
 
 The legacy compiler assigns build identifiers and a PE timestamp. A fresh build can therefore have a different SHA-256 from the downloadable executable. Use the published checksum to verify the packaged executable.
 
