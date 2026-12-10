@@ -1,6 +1,6 @@
-# SyncLantern
+# SyncLantern for OneDrive
 
-SyncLantern is a free, source-available Windows desktop utility for monitoring Microsoft OneDrive Personal. It provides deeper visibility into available synchronization activity, progress and potential problems, helping everyday users and developers make informed troubleshooting decisions.
+SyncLantern for OneDrive is a free, source-available Windows desktop utility for monitoring Microsoft OneDrive Personal synchronization. It provides deeper visibility into available synchronization activity, progress and potential problems, helping everyday users and developers make informed troubleshooting decisions.
 
 ![SyncLantern dashboard with a confirmed sync and a sample Outlook archive](docs/screenshots/dashboard.png)
 
@@ -20,7 +20,7 @@ Screenshots use demonstration data. See [active synchronization](docs/screenshot
 
 **Portable, Download-and-Run Application — No Installer Required**
 
-1. Download and extract `SyncLantern-1.9.4.0-portable.zip` from the [GitHub Releases page](https://github.com/StinkEyeSyndicate/SyncLantern/releases). It contains the versioned executable, `SHA256SUMS.txt`, and the combined license. The same files are also available individually.
+1. Download and extract `SyncLantern-1.9.4.0-portable.zip` from the [GitHub Releases page](https://github.com/StinkEyeSyndicate/SyncLantern-for-OneDrive/releases). It contains the versioned executable, `SHA256SUMS.txt`, and the combined license. The same files are also available individually.
 2. Compare the executable's hash with `SHA256SUMS.txt`. For version 1.9.4.0, run `Get-FileHash -Algorithm SHA256 -LiteralPath '.\SyncLantern-for-OneDrive-1.9.4.0.exe'` in PowerShell from the download folder. The executable is unsigned, so Windows may show a security or publisher warning.
 3. For permanent use, paste `%LOCALAPPDATA%` into File Explorer, create `Programs\SyncLantern` if needed, and place the executable there. Another local folder, such as `C:\Tools\SyncLantern`, also works. Desktop and Downloads are suitable for a quick launch. Keep the permanent copy outside OneDrive-synced folders so you can open the monitor even when sync is unavailable.
 4. Double-click the executable. Live monitoring requires the OneDrive Personal desktop app to be running and signed in. If OneDrive is closed, the dashboard shows **OneDrive stopped** and offers **Start OneDrive**. Open **Sync Report** to review observed file outcomes.
